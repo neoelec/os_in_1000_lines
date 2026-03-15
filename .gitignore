@@ -1,0 +1,10 @@
+*.patch
+.gdb_history
+.gdbinit
+bin/
+disk.tar
+disk/*
+obj/
+operating-system-in-1000-lines/
+qemu.log
+target.cmm

@@ -1,0 +1,29 @@
+B::
+
+PRIVATE &E_Func &E_Args
+ENTRY &E_Func %LINE &E_Args
+PRIVATE &ret
+
+GOSUB &E_Func &E_Args
+ENTRY %LINE &ret
+
+ENDDO &ret
+
+on_init_soc:
+(
+  Break.SELect Program SOFT
+  sYmbol.SourcePATH.SetRecurseDir &G_RCN_PWD
+  &G_RCN_Default_Entry="boot"
+
+  RETURN
+)
+
+on_booting:
+(
+  RETURN
+)
+
+on_running:
+(
+  RETURN
+)
